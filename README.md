@@ -4,7 +4,7 @@ Every year in December, several platforms organize cybersecurity and hacking eve
 
 Below is a curated list of the main free cybersecurity holiday events for the **2026** season.
 
-> **Last updated:** November 23, 2026
+> **Last updated:** December 1, 2026
 >
 > **Legend:** ✅ = dates confirmed by the organizer · 🕒 = not yet announced; dates follow the previous edition and may change. Note that direct event URLs/subdomains for `🕒` events may return a `404` or redirect until the organizer launches the 2026 page.
 
@@ -14,13 +14,13 @@ Below is a curated list of the main free cybersecurity holiday events for the **
 |-----------------------------------------|---------------------------|--------------------|--------------------|------------------------------------------------------------------------------------|
 | **SANS – Holiday Hack Challenge (HHC)** | General                   | Live now ✅         | Jan 5, 2027 ✅      | [Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) |
 | **TryHackMe – Advent of Cyber (AoC)**   | General                   | Dec 1, 2026 ✅      | Dec 24, 2026 ✅     | [Advent of Cyber](https://tryhackme.com/adventofcyber26)                           |
-| **⮑ Advent of Cyber (AoC) Side Quest**  | General                   | Dec 1, 2026 🕒      | Dec 24, 2026 🕒     | [Advent of Cyber Side Quest](https://tryhackme.com/adventofcyber26/sidequest)      |
+| **⮑ Advent of Cyber (AoC) Side Quest**  | General                   | Dec 1, 2026 🕒      | Dec 24, 2026 🕒     | [Advent of Cyber Side Quest](https://tryhackme.com/adventofcyber26)                |
 | **pwn.college – Advent of Pwn**         | Binary Exploitation (Pwn) | Dec 1, 2026 ✅      | Dec 25, 2026 ✅     | [Advent of Pwn](https://www.lowlevel.academy/)                                     |
 | **Root-Me – Root-XMAS**                 | General                   | Dec 1, 2026 🕒      | Dec 24, 2026 🕒     | [Root-XMAS](https://ctf.xmas.root-me.org/)                                         |
 | **CyberStudents – Advent of CTF**       | General                   | Dec 1, 2026 🕒      | Dec 25, 2026 🕒     | [Advent of CTF](https://cyberstudents.net/advent)                                  |
 | **OSINT4Fun – Advent of OSINT**         | OSINT                     | Dec 1, 2026 ✅      | Dec 24, 2026 ✅     | [Advent of OSINT](https://en.osint4fun.eu/)                                        |
-| **STAR Labs – Hex Advent**              | General                   | Dec 1, 2026 🕒      | Dec 31, 2026 🕒     | [Hex Advent](https://hex-advent.starlabs.sg/)                                      |
-| **Flagvent**                            | General                   | Dec 1, 2026 🕒      | Dec 25, 2026 🕒     | [Flagvent](https://flagvent.org/)                                                  |
+| **STAR Labs – Hex Advent**              | General                   | Dec 1, 2026 ✅      | Dec 31, 2026 ✅     | [Hex Advent](https://hex-advent.starlabs.sg/)                                      |
+| **Flagvent**                            | General                   | Dec 1, 2026 ✅      | Dec 25, 2026 🕒     | [Flagvent](https://flagvent.org/)                                                  |
 
 ## Non-cybersecurity events
 
@@ -28,7 +28,7 @@ Not into security? These holiday-season challenges are free and run on the same 
 
 | Event Name                          | Focus Area               | Start Date     | End Date        | Link                                                        |
 |-------------------------------------|--------------------------|----------------|-----------------|-------------------------------------------------------------|
-| **Advent of Code**                  | Programming / algorithms | Dec 1, 2026 ✅  | Dec 12, 2026 🕒 | [Advent of Code](https://adventofcode.com/)                 |
+| **Advent of Code**                  | Programming / algorithms | Dec 1, 2026 ✅  | Dec 12, 2026 ✅ | [Advent of Code](https://adventofcode.com/)                 |
 | **Advent of Sysadmin (SadServers)** | Linux / DevOps           | Dec 1, 2026 ✅  | Dec 12, 2026 ✅ | [Advent of Sysadmin](https://sadservers.com/advent)           |
 | **Advent of Rust**                  | Rust                     | Dec 1, 2026 ✅  | Dec 25, 2026 ✅ | [Advent of Rust](https://www.rustfinity.com/advent-of-rust)   |
 | **AI Advent Challenge**             | Practical AI skills      | Dec 1, 2026 ✅  | Dec 25, 2026 ✅ | [AI Advent Challenge](https://aiadventchallenge.com/)         |
