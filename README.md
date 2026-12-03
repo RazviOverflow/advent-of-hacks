@@ -32,6 +32,7 @@ Not into security? These holiday-season challenges are free and run on the same 
 | **Advent of Sysadmin (SadServers)** | Linux / DevOps           | Dec 1, 2026 ✅  | Dec 12, 2026 ✅ | [Advent of Sysadmin](https://sadservers.com/advent)           |
 | **Advent of Rust**                  | Rust                     | Dec 1, 2026 ✅  | Dec 25, 2026 ✅ | [Advent of Rust](https://www.rustfinity.com/advent-of-rust)   |
 | **AI Advent Challenge**             | Practical AI skills      | Dec 1, 2026 ✅  | Dec 25, 2026 ✅ | [AI Advent Challenge](https://aiadventchallenge.com/)         |
+| **Advent of Code Review**           | Secure Coding            | Dce 1, 2026 ✅  | Dec 25, 2026 ✅ | [Advent of Code Review](https://pentesterlab.com/advent) |
 
 ## Contributing
 
